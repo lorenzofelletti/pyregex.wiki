@@ -1,0 +1,1 @@
+Full documentation [here](lorenzofeletti.github.io/pyregex).
