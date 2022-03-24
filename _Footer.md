@@ -1,1 +1,1 @@
-Full documentation [here](lorenzofeletti.github.io/pyregex).
+Full documentation [here](lorenzofelletti.github.io/pyregex).
